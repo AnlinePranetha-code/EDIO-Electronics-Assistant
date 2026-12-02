@@ -35,7 +35,7 @@ EDIOX also supports numerical problem-solving using SymPy.
 | Keyword Retrieval     | BM25                   |
 | Hybrid Retrieval      | Reciprocal Rank Fusion |
 | Reranking             | Cross-Encoder          |
-| Answer Generation     | Google Gemini API      |
+| Answer Generation     | Google Gemini API (gemini-3.5-flash-lite)    |
 | Numerical Computation | SymPy                  |
 | User Interface        | Streamlit              |
 
@@ -244,7 +244,7 @@ Open the local URL displayed in the terminal.
 
 **EDIOX – Electronics Book Assistant Demonstration**
 
-[Watch the EDIOX Demo Video](YOUR_DEMO_VIDEO_LINK_HERE)
+[Watch the EDIOX Demo Video](https://youtu.be/LHyEKKw7tTg)
 
 The demonstration covers:
 
