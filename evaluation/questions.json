@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is Ohm's law?",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 79
+  },
+  {
+    "question": "What is Kirchhoff's voltage law?",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 82
+  },
+  {
+    "question": "What is Kirchhoff's current law?",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 115
+  },
+  {
+    "question": "Explain series circuits.",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 76
+  },
+  {
+    "question": "Explain parallel circuits.",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 111
+  },
+  {
+    "question": "What is the voltage divider rule?",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 82
+  },
+  {
+    "question": "What is the current divider rule?",
+    "expected_source": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "expected_page": 115
+  },
+  {
+    "question": "Explain the working of a PN junction diode.",
+    "expected_source": "Fiore_Semiconductor_Devices.pdf",
+    "expected_page": 31
+  },
+  {
+    "question": "What is the purpose of a Zener diode?",
+    "expected_source": "Fiore_Semiconductor_Devices.pdf",
+    "expected_page": 56
+  },
+  {
+    "question": "Explain the operation of a transistor.",
+    "expected_source": "Fiore_Semiconductor_Devices.pdf",
+    "expected_page": 94
+  }
+]

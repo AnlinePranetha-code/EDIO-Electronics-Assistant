@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+
+# Original textbooks
+books/*.pdf
+
+# Generated data and vector database
+data/
+
+# Challenge documents
+challenge/*.pdf
+
+# IDE
+.vscode/
