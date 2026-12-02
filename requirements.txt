@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+sentence-transformers
+chromadb
+rank-bm25
+sympy
+google-genai
+python-dotenv
+numpy
